@@ -125,7 +125,7 @@ function valueFrac(n,d){return n/d}
 function levelForScore(){return Math.min(4,Math.floor(score/50))}
 function qGen(){
   const L=level;
-  let a,b,ans,text;
+  let a,b,ans,text,ansLabel;
   if(L===0){
     a=rnd(1,9); b=rnd(1,9);
     if(Math.random()<.5){ans=a+b;text=`${a} + ${b} = ?`}else{if(b>a)[a,b]=[b,a];ans=a-b;text=`${a} − ${b} = ?`}
