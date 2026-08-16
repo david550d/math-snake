@@ -240,7 +240,7 @@ function draw(){
   for(let x=0;x<=COLS;x++){ctx.beginPath();ctx.moveTo(x*cell,0);ctx.lineTo(x*cell,ROWS*cell);ctx.stroke()}
   for(let y=0;y<=ROWS;y++){ctx.beginPath();ctx.moveTo(0,y*cell);ctx.lineTo(COLS*cell,y*cell);ctx.stroke()}
   foods.forEach(f=>{
-    ctx.beginPath();ctx.arc(f.x*cell+20,f.y*cell+20,16,0,Math.PI*2);ctx.fillStyle=f.correct?'#49d99d':'#e56b73';ctx.fill();
+    ctx.beginPath();ctx.arc(f.x*cell+20,f.y*cell+20,16,0,Math.PI*2);ctx.fillStyle='#e56b73';ctx.fill();
     ctx.fillStyle='#06202b';ctx.font='bold 15px system-ui';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(f.label,f.x*cell+20,f.y*cell+20);
   });
   snake?.forEach((s,i)=>{
