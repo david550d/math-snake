@@ -196,7 +196,7 @@ function eatFood(f){
 }
 function setSpeed(){
   clearInterval(timer);
-  timer=setInterval(tick,Math.max(75,170-level*18-streak*3));
+  timer=setInterval(tick,Math.max(300,(170-level*18-streak*3)*4));
 }
 function startGame(){
   document.getElementById('overlay').classList.add('hidden');
